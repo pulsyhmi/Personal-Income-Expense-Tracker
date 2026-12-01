@@ -1,0 +1,6 @@
+{
+  "name": "Personal Income & Expense Tracker",
+  "description": "Real-time personal finance manager connected directly to your Google Sheets via Google Apps Script with analytics and instant transaction logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
